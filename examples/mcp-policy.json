@@ -1,0 +1,12 @@
+{
+  "default": "deny",
+  "providers": {
+    "company-local": {
+      "allow": ["gitlab", "dumper", "github"]
+    },
+    "company-openrouter": {
+      "allow": ["github"],
+      "deny": ["gitlab", "dumper"]
+    }
+  }
+}
